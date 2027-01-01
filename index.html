@@ -70,6 +70,7 @@ function tick(){
     box.innerHTML = '<p class="letter">كل سنة وانتي أطيب وأجمل وأحن واحدة في الدنيا كلها ❤️<br>كل سنة وانتي طيبة يا قمر</p>';
     clearInterval(timer);
     document.getElementById('after').hidden=false;
+    party();
     return;
   }
   box.innerHTML = [[Math.floor(s/86400),"يوم"],[Math.floor(s/3600)%24,"ساعة"],[Math.floor(s/60)%60,"دقيقة"],[s%60,"ثانية"]].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join("");
@@ -88,7 +89,7 @@ function party(){
     document.body.append(b);
   }
 }
-["ضحكتك","عينيكي","حنيتك","طيبة قلبك","صوتك","إنك بتسمعيني","خوفك عليا","جدعنتك","دماغك","رغيك الحلو","قمصتك الكيوت","دعمك ليا","بساطتك","إني ببقى على طبيعتي معاكي","إنك إنتي، نونو"].forEach((t,i)=>{
+["ضحكتك","عينيكي","حنيتك","طيبة قلبك","صوتك","إنك بتسمعيني","خوفك عليا","جدعنتك","دماغك","رغيك الحلو","غيرتك","دعمك ليا","بساطتك","إني ببقى على طبيعتي معاكي","إنك إنتي، نونو"].forEach((t,i)=>{
   const b=document.createElement("button");
   b.textContent=i+1;
   b.onclick=()=>b.textContent=t;
